@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Symbiosis Admission Registration</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2{
+            text-align:center;
+            color:#2c3e50;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h2>Symbiosis Admission Registration Form</h2>
+
+<form id="registrationForm" onsubmit="return validateForm()">
+
+<label>Name:</label>
+<input type="text" id="name"><br><br>
+
+<label>Email ID:</label>
+<input type="email" id="email"><br><br>
+
+<label>Password:</label>
+<input type="password" id="password"><br><br>
+
+<label>Confirm Password:</label>
+<input type="password" id="confirmPassword"><br><br>
+
+<label>Gender:</label>
+<input type="checkbox" name="gender"> Male
+<input type="checkbox" name="gender"> Female
+<input type="checkbox" name="gender"> Other
+<br><br>
+
+<label>Course:</label>
+<select id="course">
+<option value="">Select Course</option>
+<option>BTech</option>
+<option>BBA</option>
+<option>BCA</option>
+<option>MBA</option>
+</select>
+
+<br><br>
+
+<button type="submit">Register</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
